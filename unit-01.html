@@ -77,4 +77,5 @@ $("#saveProject").onclick=()=>{localStorage.setItem(key+"project",$("#project").
 $("#project").value=localStorage.getItem(key+"project")||"";
 done=(()=>{try{return JSON.parse(localStorage.getItem(key+"done")||"{}")}catch(e){return {}}})();paint();renderCard();document.querySelector('[data-tab="cards"]').click();
 })();
-</script></body></html>
+</script><script src="https://motaalemsmart.github.io/smart-learner-tools/shared/header.js?v=fc975536" defer></script>
+</body></html>

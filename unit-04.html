@@ -42,4 +42,5 @@
  $("#tabs").onclick=e=>{let b=e.target.closest("[data-t]");if(!b)return;document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.id===b.dataset.t));document.querySelectorAll("[data-t]").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));history.replaceState(null,"","#"+b.dataset.t)};
  $("#copy").onclick=()=>{navigator.clipboard?.writeText($("#prompt").textContent).then(()=>$("#copy").textContent="تم النسخ ✓")};$("#save").onclick=()=>{localStorage.setItem("a2-4-project",$("#project").value);$("#saved").textContent=" · تم الحفظ ✓"};$("#project").value=localStorage.getItem("a2-4-project")||"";paint();card();document.querySelector('[data-t="cards"]').click();
  })();
- </script></body></html>
+ </script><script src="https://motaalemsmart.github.io/smart-learner-tools/shared/header.js?v=fc975536" defer></script>
+</body></html>
